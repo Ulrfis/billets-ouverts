@@ -8,6 +8,14 @@ Aucune release numérotée ni publication n’a été vérifiée. Les changement
 
 ## [Non publié]
 
+### Sécurité et outillage
+
+#### 2026-12-21 — CI GitHub et dépendances
+
+- Ajout d’une CI GitHub Actions (`.github/workflows/ci.yml`) sur PR et sur main : installation figée Bun 1.4.5, lint, `tsc --noEmit`, tests, build ; docs ignorées, `concurrency` et délai maximal de 15 minutes.
+- Zod passe de 3.25.76 à 4.6.6 (correctif de l’avis GHSA-mrhx-c7xc-m3w5, sans correctif en 3.x) ; l’identifiant de bloc du callout utilise `z.guid()` pour garder la souplesse de l’ancien `uuid()`. Vitest 4.1.12 (avis @vitest/mocker).
+- Restent deux avis modérés minimatch, transitifs de l’outillage ESLint (correctif en 11.x, hors plage) ; aucun impact sur l’application servie.
+
 ### Ajouté
 
 #### 2026-10-13 — Immersion blanche abstraite

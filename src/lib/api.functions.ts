@@ -415,7 +415,7 @@ async function loadNotionContent(key: string) {
 }
 
 export const getNotionCallout = createServerFn({ method: "GET" })
-  .inputValidator((input) => z.object({ blockId: z.string().uuid() }).parse(input))
+  .inputValidator((input) => z.object({ blockId: z.guid() }).parse(input))
   .handler(async ({ data }) => {
     const key = process.env["NOTION_API_KEY"];
     if (!key)
