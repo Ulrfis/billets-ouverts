@@ -135,12 +135,72 @@ export type Marginalia = {
 };
 
 export const MARGINALIA: Marginalia[] = [
-  { id: "m1", passageId: "p1", type: "écho", voice: "auteur reconnu", author: "Serge Daney", text: "« Le cinéma, c'est ce qui se voit en salle ; la télévision, ce qui se voit chez soi. » La frontière n'a jamais été aussi poreuse.", source: "Le Salaire du zappeur", year: 1988, lang: "FR" },
-  { id: "m2", passageId: "p3", type: "prolongement", voice: "auteur reconnu", author: "Lev Manovich", text: "New media objects are not fixed once and for all, but can exist in different, potentially infinite versions.", source: "The Language of New Media", year: 2001, lang: "EN" },
-  { id: "m3", passageId: "p5", type: "contrepoint", voice: "praticien", author: "Céline Sciamma", text: "La salle n'est pas un format, c'est un pacte. Ouvrir le film, c'est risquer de rompre ce pacte d'attention qui fait sa force.", source: "Entretien, Les Inrocks", year: 2020, lang: "FR" },
-  { id: "m4", passageId: "p8", type: "écho", voice: "praticien", author: "Kogonada", text: "The video essay is film criticism that speaks the language of cinema itself.", source: "Sight & Sound", year: 2014, lang: "EN" },
-  { id: "m5", passageId: "p11", type: "prolongement", voice: "auteur reconnu", author: "Henry Jenkins", text: "Participatory culture shifts the focus of literacy from individual expression to community involvement.", source: "Confronting the Challenges of Participatory Culture", year: 2009, lang: "EN" },
-  { id: "m6", passageId: "p13", type: "contrepoint", voice: "auteur reconnu", author: "Martin Scorsese", text: "Content became a business term for all moving images… The art of cinema is being systematically devalued.", source: "Harper's Magazine", year: 2021, lang: "EN" },
+  {
+    id: "m1",
+    passageId: "p1",
+    type: "écho",
+    voice: "auteur reconnu",
+    author: "Serge Daney",
+    text: "« Le cinéma, c'est ce qui se voit en salle ; la télévision, ce qui se voit chez soi. » La frontière n'a jamais été aussi poreuse.",
+    source: "Le Salaire du zappeur",
+    year: 1988,
+    lang: "FR",
+  },
+  {
+    id: "m2",
+    passageId: "p3",
+    type: "prolongement",
+    voice: "auteur reconnu",
+    author: "Lev Manovich",
+    text: "New media objects are not fixed once and for all, but can exist in different, potentially infinite versions.",
+    source: "The Language of New Media",
+    year: 2001,
+    lang: "EN",
+  },
+  {
+    id: "m3",
+    passageId: "p5",
+    type: "contrepoint",
+    voice: "praticien",
+    author: "Céline Sciamma",
+    text: "La salle n'est pas un format, c'est un pacte. Ouvrir le film, c'est risquer de rompre ce pacte d'attention qui fait sa force.",
+    source: "Entretien, Les Inrocks",
+    year: 2020,
+    lang: "FR",
+  },
+  {
+    id: "m4",
+    passageId: "p8",
+    type: "écho",
+    voice: "praticien",
+    author: "Kogonada",
+    text: "The video essay is film criticism that speaks the language of cinema itself.",
+    source: "Sight & Sound",
+    year: 2014,
+    lang: "EN",
+  },
+  {
+    id: "m5",
+    passageId: "p11",
+    type: "prolongement",
+    voice: "auteur reconnu",
+    author: "Henry Jenkins",
+    text: "Participatory culture shifts the focus of literacy from individual expression to community involvement.",
+    source: "Confronting the Challenges of Participatory Culture",
+    year: 2009,
+    lang: "EN",
+  },
+  {
+    id: "m6",
+    passageId: "p13",
+    type: "contrepoint",
+    voice: "auteur reconnu",
+    author: "Martin Scorsese",
+    text: "Content became a business term for all moving images… The art of cinema is being systematically devalued.",
+    source: "Harper's Magazine",
+    year: 2021,
+    lang: "EN",
+  },
 ];
 
 export const VERSIONS = [
@@ -153,7 +213,10 @@ export const VERSIONS = [
 ] as const;
 export type VersionId = (typeof VERSIONS)[number]["id"];
 
-export const VERSION_META: Record<Exclude<VersionId, "original">, { note: string; paragraphs: string[] }> = {
+export const VERSION_META: Record<
+  Exclude<VersionId, "original">,
+  { note: string; paragraphs: string[] }
+> = {
   breve: {
     note: "Lecture ≈ 2 minutes — condensé par l'auteur.",
     paragraphs: [
@@ -216,14 +279,63 @@ export const CARNET = [
 ];
 
 export const GENEALOGY = [
-  { id: "g0", kind: "Original", title: "Et si… le cinéma embrassait le web ?", by: "Ulrich Fischer", date: "2019-03-14", depth: 0 },
+  {
+    id: "g0",
+    kind: "Original",
+    title: "Et si… le cinéma embrassait le web ?",
+    by: "Ulrich Fischer",
+    date: "2019-03-14",
+    depth: 0,
+  },
   { id: "g1", kind: "Version", title: "Brève", by: "Ulrich Fischer", date: "2019-03-20", depth: 1 },
-  { id: "g2", kind: "Version", title: "Grand format", by: "Ulrich Fischer", date: "2020-01-08", depth: 1 },
-  { id: "g3", kind: "Version", title: "Variation — étudiant en cinéma", by: "Atelier ECAL", date: "2022-10-02", depth: 1 },
-  { id: "g4", kind: "Remix", title: "Manifeste en six points", by: "Léa M.", date: "2023-05-17", depth: 1 },
-  { id: "g5", kind: "Tangente", title: "Et si le jeu vidéo avait déjà répondu ?", by: "Samir K.", date: "2023-06-01", depth: 2 },
-  { id: "g6", kind: "Version", title: "Relecture 2026", by: "Ulrich Fischer", date: "2026-02-11", depth: 1 },
-  { id: "g7", kind: "Tangente", title: "La salle comme rituel laïc", by: "Claire D.", date: "2026-04-22", depth: 2 },
+  {
+    id: "g2",
+    kind: "Version",
+    title: "Grand format",
+    by: "Ulrich Fischer",
+    date: "2020-01-08",
+    depth: 1,
+  },
+  {
+    id: "g3",
+    kind: "Version",
+    title: "Variation — étudiant en cinéma",
+    by: "Atelier ECAL",
+    date: "2022-10-02",
+    depth: 1,
+  },
+  {
+    id: "g4",
+    kind: "Remix",
+    title: "Manifeste en six points",
+    by: "Léa M.",
+    date: "2023-05-17",
+    depth: 1,
+  },
+  {
+    id: "g5",
+    kind: "Tangente",
+    title: "Et si le jeu vidéo avait déjà répondu ?",
+    by: "Samir K.",
+    date: "2023-06-01",
+    depth: 2,
+  },
+  {
+    id: "g6",
+    kind: "Version",
+    title: "Relecture 2026",
+    by: "Ulrich Fischer",
+    date: "2026-02-11",
+    depth: 1,
+  },
+  {
+    id: "g7",
+    kind: "Tangente",
+    title: "La salle comme rituel laïc",
+    by: "Claire D.",
+    date: "2026-04-22",
+    depth: 2,
+  },
 ];
 
 export const REACTIONS = [

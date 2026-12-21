@@ -6,18 +6,18 @@
 
 ## 1. Fiche d’identité
 
-| Élément | Valeur actuelle |
-|---|---|
-| Nom | Billets ouverts |
-| Problème exploré | Transformer un article linéaire en expérience de lecture participative sans surcharger le texte |
-| Public principal | Lecteurs d’essais sur le cinéma et le web ; contributeurs au billet |
-| Responsable du projet | Ulrich Fischer, demandeur du prototype ; relation Notion non résolue |
-| Agent / outil de création | Lovable |
-| Type / état | Prototype expérimental / En cours de construction |
-| Version documentée | État du code relu le 2026-10-13 ; `c0c31ea` est une référence historique, pas la version actuelle ; aucun tag vérifié |
-| Début du développement spécifique | 2026-10-11, d’après l’historique Git ; template antérieur du 2026-10-07 |
-| Date de lancement public | Aucun lancement public constaté |
-| Dernière vérification documentaire | 2026-10-13 ; 40 tests réussis dans 8 fichiers |
+| Élément                            | Valeur actuelle                                                                                                       |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Nom                                | Billets ouverts                                                                                                       |
+| Problème exploré                   | Transformer un article linéaire en expérience de lecture participative sans surcharger le texte                       |
+| Public principal                   | Lecteurs d’essais sur le cinéma et le web ; contributeurs au billet                                                   |
+| Responsable du projet              | Ulrich Fischer, demandeur du prototype ; relation Notion non résolue                                                  |
+| Agent / outil de création          | Lovable                                                                                                               |
+| Type / état                        | Prototype expérimental / En cours de construction                                                                     |
+| Version documentée                 | État du code relu le 2026-10-13 ; `c0c31ea` est une référence historique, pas la version actuelle ; aucun tag vérifié |
+| Début du développement spécifique  | 2026-10-11, d’après l’historique Git ; template antérieur du 2026-10-07                                               |
+| Date de lancement public           | Aucun lancement public constaté                                                                                       |
+| Dernière vérification documentaire | 2026-10-13 ; 40 tests réussis dans 8 fichiers                                                                         |
 
 ## 2. Vue d’ensemble produit
 
@@ -47,20 +47,20 @@ Le brief demandait une page française avec dix interactions, sans comptes, avec
 
 ## 3. Sources de vérité et liens
 
-| Source | Lien ou chemin | Rôle / fraîcheur |
-|---|---|---|
-| URL publiée fournie par le projet | https://billets-ouverts.lovable.app | Existence de l’URL connue ; contenu déployé, date et parité avec ce code non vérifiés dans cette session |
-| Preview | https://id-preview--00a5b37b-26c1-429d-abb8-0f07b490bbd4.lovable.app | URL fournie par le projet ; accès externe non retesté le 2026-10-13 |
-| Dépôt GitHub | À confirmer — aucune URL GitHub vérifiée | Ne pas confondre stockage Git interne et GitHub |
-| Brief approuvé | [.lovable/plan/billets-ouverts-ux-prototype-2026-10-11.md](.lovable/plan/billets-ouverts-ux-prototype-2026-10-11.md) | Intention initiale ; détails Notion dépassés |
-| Architecture | [AGENTS.md](AGENTS.md) | Règles actuelles |
-| Design | [src/styles.css](src/styles.css) | Tokens et typographie |
-| Historique / récit | [CHANGELOG.md](CHANGELOG.md), [STORY.md](STORY.md) | Créés le 2026-10-12 |
-| Fiche « Applications générées » | À confirmer — fiche non identifiée | Aucune synchronisation effectuée par cette mise à jour |
-| Vérifications | Section 9 | Résultats datés, sans secrets |
-| Reprise Cursor | Section 7.7 | Contrat actuel, fichiers à lire, priorités et limites Coolify |
-| Organique IA | [NOTION-IA-BASE.md](NOTION-IA-BASE.md) | Base branchée, deux usages ; validation et secours documentés |
-| Audit Cursor / Notion | [NOTION-CURSOR-AUDIT.md](NOTION-CURSOR-AUDIT.md) | Instantané en lecture seule du 2026-10-13, pas une direction produit |
+| Source                            | Lien ou chemin                                                                                                       | Rôle / fraîcheur                                                                                         |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| URL publiée fournie par le projet | https://billets-ouverts.lovable.app                                                                                  | Existence de l’URL connue ; contenu déployé, date et parité avec ce code non vérifiés dans cette session |
+| Preview                           | https://id-preview--00a5b37b-26c1-429d-abb8-0f07b490bbd4.lovable.app                                                 | URL fournie par le projet ; accès externe non retesté le 2026-10-13                                      |
+| Dépôt GitHub                      | À confirmer — aucune URL GitHub vérifiée                                                                             | Ne pas confondre stockage Git interne et GitHub                                                          |
+| Brief approuvé                    | [.lovable/plan/billets-ouverts-ux-prototype-2026-10-11.md](.lovable/plan/billets-ouverts-ux-prototype-2026-10-11.md) | Intention initiale ; détails Notion dépassés                                                             |
+| Architecture                      | [AGENTS.md](AGENTS.md)                                                                                               | Règles actuelles                                                                                         |
+| Design                            | [src/styles.css](src/styles.css)                                                                                     | Tokens et typographie                                                                                    |
+| Historique / récit                | [CHANGELOG.md](CHANGELOG.md), [STORY.md](STORY.md)                                                                   | Créés le 2026-10-12                                                                                      |
+| Fiche « Applications générées »   | À confirmer — fiche non identifiée                                                                                   | Aucune synchronisation effectuée par cette mise à jour                                                   |
+| Vérifications                     | Section 9                                                                                                            | Résultats datés, sans secrets                                                                            |
+| Reprise Cursor                    | Section 7.7                                                                                                          | Contrat actuel, fichiers à lire, priorités et limites Coolify                                            |
+| Organique IA                      | [NOTION-IA-BASE.md](NOTION-IA-BASE.md)                                                                               | Base branchée, deux usages ; validation et secours documentés                                            |
+| Audit Cursor / Notion             | [NOTION-CURSOR-AUDIT.md](NOTION-CURSOR-AUDIT.md)                                                                     | Instantané en lecture seule du 2026-10-13, pas une direction produit                                     |
 
 **Hiérarchie locale :** tests et application exécutée, puis code actuel, historique Git, brief et récit. Le code direct Notion prévaut sur la mention du connecteur dans le plan initial. Les relations vides ne prouvent pas une fonctionnalité absente ; elles ne doivent pas être remplacées par des données inventées.
 
@@ -68,31 +68,31 @@ Le brief demandait une page française avec dix interactions, sans comptes, avec
 
 ### 4.1 Utilisateurs et situations d’usage
 
-| Profil | Besoin | Situation | Résultat |
-|---|---|---|---|
-| Lecteur | Comprendre et discuter un essai | Lecture sur ordinateur ou téléphone | Avis, question, digression ou nouvelle lecture |
-| Contributeur | Prolonger le billet | Depuis un passage ou la fin du texte | Proposition dans la file locale |
-| Testeur / responsable | Examiner les contributions du prototype | Même navigateur | Approbation ou rejet local |
+| Profil                | Besoin                                  | Situation                            | Résultat                                       |
+| --------------------- | --------------------------------------- | ------------------------------------ | ---------------------------------------------- |
+| Lecteur               | Comprendre et discuter un essai         | Lecture sur ordinateur ou téléphone  | Avis, question, digression ou nouvelle lecture |
+| Contributeur          | Prolonger le billet                     | Depuis un passage ou la fin du texte | Proposition dans la file locale                |
+| Testeur / responsable | Examiner les contributions du prototype | Même navigateur                      | Approbation ou rejet local                     |
 
 ### 4.2 Parcours clés
 
-| Parcours | Étapes / sortie | État | Preuve |
-|---|---|---|---|
-| Lecture | Ouvrir `/` → contenu Notion ou secours → lire / ouvrir une digression | Implémenté | `src/routes/index.tsx`, `src/components/billet/Passage.tsx` |
-| Avis et commentaire | Ouvrir le marqueur → choisir un avis → « Pourquoi ? » → confirmation | Implémenté, local | `src/components/billet/Passage.tsx`, `src/lib/store.ts` |
-| Matériaux | « Autour du billet » → onglet → contenu lié | Implémenté, sans onglet Versions | `src/components/billet/RelatedPanel.tsx`, `src/routes/index.tsx` |
-| Dialogue | Passage → consentement → question → réponse ; voix facultative | Partiel, services non retestés de bout en bout cette session | `src/components/billet/Dialogue.tsx`, `src/lib/api.functions.ts` |
-| Traces | Interactif → + → passage/mot-clé ; fil → recherche, suppression, retour | Implémenté, local | `traces.ts`, `store.ts`, `ReaderSidebar.tsx` |
-| Mondes | Séparateur → jour : garder une citation ; nuit : choisir 1–5 traces → lancer → écouter | Implémenté ; quota local, voix à revalider | `Worlds.tsx`, `api.functions.ts` |
-| Page liée | Callout « Statique. » → retournement → page entière → retour | Vérification réelle rapportée dans la session précédente | `PrototypePassages.tsx`, `EditorialArticle.tsx` |
-| Contribution / modération | Formulaire → file locale → `/moderation` → approuver/rejeter | Implémenté, non partagé | `src/components/billet/Contribute.tsx`, `src/routes/moderation.tsx` |
+| Parcours                  | Étapes / sortie                                                                        | État                                                         | Preuve                                                              |
+| ------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------- |
+| Lecture                   | Ouvrir `/` → contenu Notion ou secours → lire / ouvrir une digression                  | Implémenté                                                   | `src/routes/index.tsx`, `src/components/billet/Passage.tsx`         |
+| Avis et commentaire       | Ouvrir le marqueur → choisir un avis → « Pourquoi ? » → confirmation                   | Implémenté, local                                            | `src/components/billet/Passage.tsx`, `src/lib/store.ts`             |
+| Matériaux                 | « Autour du billet » → onglet → contenu lié                                            | Implémenté, sans onglet Versions                             | `src/components/billet/RelatedPanel.tsx`, `src/routes/index.tsx`    |
+| Dialogue                  | Passage → consentement → question → réponse ; voix facultative                         | Partiel, services non retestés de bout en bout cette session | `src/components/billet/Dialogue.tsx`, `src/lib/api.functions.ts`    |
+| Traces                    | Interactif → + → passage/mot-clé ; fil → recherche, suppression, retour                | Implémenté, local                                            | `traces.ts`, `store.ts`, `ReaderSidebar.tsx`                        |
+| Mondes                    | Séparateur → jour : garder une citation ; nuit : choisir 1–5 traces → lancer → écouter | Implémenté ; quota local, voix à revalider                   | `Worlds.tsx`, `api.functions.ts`                                    |
+| Page liée                 | Callout « Statique. » → retournement → page entière → retour                           | Vérification réelle rapportée dans la session précédente     | `PrototypePassages.tsx`, `EditorialArticle.tsx`                     |
+| Contribution / modération | Formulaire → file locale → `/moderation` → approuver/rejeter                           | Implémenté, non partagé                                      | `src/components/billet/Contribute.tsx`, `src/routes/moderation.tsx` |
 
 ### 4.3 Écrans, routes et états importants
 
-| Route | Rôle | États | Accès | Fichier |
-|---|---|---|---|---|
-| `/` | Billet et panneaux | Notion / secours, original, portes et panneaux fermés / ouverts | Public | `src/routes/index.tsx` |
-| `/moderation` | Avis et file | Vide, attente, approuvé, rejeté | Public, sans contrôle de rôle | `src/routes/moderation.tsx` |
+| Route         | Rôle               | États                                                           | Accès                         | Fichier                     |
+| ------------- | ------------------ | --------------------------------------------------------------- | ----------------------------- | --------------------------- |
+| `/`           | Billet et panneaux | Notion / secours, original, portes et panneaux fermés / ouverts | Public                        | `src/routes/index.tsx`      |
+| `/moderation` | Avis et file       | Vide, attente, approuvé, rejeté                                 | Public, sans contrôle de rôle | `src/routes/moderation.tsx` |
 
 Chaque route possède ses propres métadonnées françaises. La couverture HTTPS est reprise dans les métadonnées sociales du billet lorsqu’elle est disponible.
 
@@ -123,25 +123,25 @@ Chaque route possède ses propres métadonnées françaises. La couverture HTTPS
 
 ### 5.1 Couverture fonctionnelle
 
-| Fonction | État | Limites / preuve |
-|---|---|---|
-| Avis | Implémenté | Quatre réactions ; une réaction par passage remplace l’ancienne ; compteurs fictifs + avis local (`Passage.tsx`, `store.ts`) |
-| Commentaire | Implémenté | « Pourquoi ? » facultatif, confirmation et file locale (`Passage.tsx`) |
-| Tangente | Implémenté localement | Dialogue amorcé ou proposition ; approbation visible dans la généalogie locale, pas de publication distante |
-| Digressions | Implémenté | Notion : annotations séparées, extrait exact non ambigu dans un seul bloc ; secours : marqueurs historiques `[[dN|fragment]]` |
-| Grammaire Notion | Implémentée | Identifiants stables, récursion bornée, listes, citations, liens et médias ; 106 blocs textuels non vides comparés à Notion |
-| Callouts liés | Implémenté, pilote testé précédemment | Lecture à l’ouverture ; destination explicitement liée au callout du pilote, contrôlée côté serveur ; imbriqués non interactifs |
-| Fragments éditoriaux | Repli implémenté, trois repères validés mais activation reportée | Commentaires refusés (403) ; seules instructions explicites ou lignes liées « Repères éditoriaux » sont éligibles, extrait ambigu rejeté |
-| Fil personnel | Implémenté | Passages, mots-clés, citations ; recherche sans accents/casse, dédoublonnage, suppression, sélection persistée ; aucun rêve sauvegardé |
-| Monde de jour | Implémenté en 3D | Three.js / R3F, grands glaçons transparents et caméra flottante ; Citation entière + Année de toute la source Résonances, 19 entrées observées ; lecture agrandie et récolte locale |
-| Rêve de nuit | Génération réelle implémentée | OpenRouter, voix Gradium facultative ; 3 succès/jour/appareil en local, pas un quota serveur |
-| Organique IA | Branchée | `reve.nuit`, `dialogue.passage` ; réglages validés serveur, valeurs actuelles en secours |
-| Marginalia | Partiel | Notes fictives ; pas de chargement de la base Marginalia Notion |
-| Formats journalistiques | Retirés de l’expérience | Données historiques conservées ; aucun sélecteur de brève, grand format, relecture, variation ou remix |
-| Dialogue | Partiel | Texte/STT/TTS présents ; échanges temporaires annoncés ; jauge simulée |
-| Généalogie | Partiel | Arbre fictif + tangentes locales approuvées ; pas de reconstruction depuis les relations Notion |
-| Contribution | Implémenté localement | Quatre types, nom requis, licence/modération acceptées ; e-mail saisi mais non enregistré |
-| Modération | Partiel | File locale utilisable ; tableau des avis basé sur le texte fictif, pas le billet Notion ; aucune authentification |
+| Fonction                | État                                                             | Limites / preuve                                                                                                                                                                    |
+| ----------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Avis                    | Implémenté                                                       | Quatre réactions ; une réaction par passage remplace l’ancienne ; compteurs fictifs + avis local (`Passage.tsx`, `store.ts`)                                                        |
+| Commentaire             | Implémenté                                                       | « Pourquoi ? » facultatif, confirmation et file locale (`Passage.tsx`)                                                                                                              |
+| Tangente                | Implémenté localement                                            | Dialogue amorcé ou proposition ; approbation visible dans la généalogie locale, pas de publication distante                                                                         |
+| Digressions             | Implémenté                                                       | Notion : annotations séparées, extrait exact non ambigu dans un seul bloc ; secours : marqueurs historiques `[[dN                                                                   | fragment]]` |
+| Grammaire Notion        | Implémentée                                                      | Identifiants stables, récursion bornée, listes, citations, liens et médias ; 106 blocs textuels non vides comparés à Notion                                                         |
+| Callouts liés           | Implémenté, pilote testé précédemment                            | Lecture à l’ouverture ; destination explicitement liée au callout du pilote, contrôlée côté serveur ; imbriqués non interactifs                                                     |
+| Fragments éditoriaux    | Repli implémenté, trois repères validés mais activation reportée | Commentaires refusés (403) ; seules instructions explicites ou lignes liées « Repères éditoriaux » sont éligibles, extrait ambigu rejeté                                            |
+| Fil personnel           | Implémenté                                                       | Passages, mots-clés, citations ; recherche sans accents/casse, dédoublonnage, suppression, sélection persistée ; aucun rêve sauvegardé                                              |
+| Monde de jour           | Implémenté en 3D                                                 | Three.js / R3F, grands glaçons transparents et caméra flottante ; Citation entière + Année de toute la source Résonances, 19 entrées observées ; lecture agrandie et récolte locale |
+| Rêve de nuit            | Génération réelle implémentée                                    | OpenRouter, voix Gradium facultative ; 3 succès/jour/appareil en local, pas un quota serveur                                                                                        |
+| Organique IA            | Branchée                                                         | `reve.nuit`, `dialogue.passage` ; réglages validés serveur, valeurs actuelles en secours                                                                                            |
+| Marginalia              | Partiel                                                          | Notes fictives ; pas de chargement de la base Marginalia Notion                                                                                                                     |
+| Formats journalistiques | Retirés de l’expérience                                          | Données historiques conservées ; aucun sélecteur de brève, grand format, relecture, variation ou remix                                                                              |
+| Dialogue                | Partiel                                                          | Texte/STT/TTS présents ; échanges temporaires annoncés ; jauge simulée                                                                                                              |
+| Généalogie              | Partiel                                                          | Arbre fictif + tangentes locales approuvées ; pas de reconstruction depuis les relations Notion                                                                                     |
+| Contribution            | Implémenté localement                                            | Quatre types, nom requis, licence/modération acceptées ; e-mail saisi mais non enregistré                                                                                           |
+| Modération              | Partiel                                                          | File locale utilisable ; tableau des avis basé sur le texte fictif, pas le billet Notion ; aucune authentification                                                                  |
 
 Les chemins abrégés des composants renvoient à `src/components/billet/`. Les versions, réactions et exemples proviennent de `src/data/billet.ts`.
 
@@ -161,34 +161,34 @@ Il n’existe ni compte ni rôle applicatif. Tout visiteur peut lire et modifier
 
 ### 6.1 Modèle de données
 
-| Entité | Champs / finalité | Source | Sensibilité |
-|---|---|---|---|
-| Billet | Titre, date, couverture, blocs structurés avec spans, enfants et IDs | Notion, page `3f651168-2fc3-8163-9bc3-f108577ca8b8` ; secours `src/data/billet.ts` | Contenu éditorial |
-| Matériaux liés | Carnet, digressions, résonances, contributeurs, versions | Relations explicites du billet Notion | Crédits publics filtrés |
-| `myAvis` | Dictionnaire passage → réaction | localStorage | Préférences de lecture |
-| `queue` | `id`, `kind`, `passageId?`, `text`, `url?`, `name?`, `status`, `createdAt` | localStorage | Texte et pseudonyme saisis |
-| `consent` | `boolean` ou `null` | localStorage | Décision du lecteur |
-| `spent` | Nombre, initialisé à `4.2` | localStorage | Estimation illustrative |
-| `traces` / `tracesVersion` | `id`, `kind` passage/mot-clé/citation, `passageId`, `text`, `excerpt`, `createdAt`, `selected?` ; version 2 | Store local ; liste initiale vide | Fragments choisis par le lecteur |
-| Compteur rêves | `{day, n}`, date UTC ; seuls les succès comptent | localStorage `billets-ouverts-dreams` | Compteur modifiable/effaçable, pas une protection serveur |
-| Rêve produit / audio | État React et lecteur audio temporaire ; non sauvegardés dans le fil | `Worlds.tsx` | Texte généré / audio traité par prestataire |
-| Organique IA | Deux usages documentés ; champs de modèles, prompts, limites et versions | Notion ; lecture serveur par usage | Configuration éditoriale, jamais clés API |
-| Messages / audio | Historique en mémoire React, enregistrement envoyé pour transcription | Navigateur et prestataires | Contenu de conversation / voix |
+| Entité                     | Champs / finalité                                                                                           | Source                                                                             | Sensibilité                                               |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | --------------------------------------------------------- |
+| Billet                     | Titre, date, couverture, blocs structurés avec spans, enfants et IDs                                        | Notion, page `3f651168-2fc3-8163-9bc3-f108577ca8b8` ; secours `src/data/billet.ts` | Contenu éditorial                                         |
+| Matériaux liés             | Carnet, digressions, résonances, contributeurs, versions                                                    | Relations explicites du billet Notion                                              | Crédits publics filtrés                                   |
+| `myAvis`                   | Dictionnaire passage → réaction                                                                             | localStorage                                                                       | Préférences de lecture                                    |
+| `queue`                    | `id`, `kind`, `passageId?`, `text`, `url?`, `name?`, `status`, `createdAt`                                  | localStorage                                                                       | Texte et pseudonyme saisis                                |
+| `consent`                  | `boolean` ou `null`                                                                                         | localStorage                                                                       | Décision du lecteur                                       |
+| `spent`                    | Nombre, initialisé à `4.2`                                                                                  | localStorage                                                                       | Estimation illustrative                                   |
+| `traces` / `tracesVersion` | `id`, `kind` passage/mot-clé/citation, `passageId`, `text`, `excerpt`, `createdAt`, `selected?` ; version 2 | Store local ; liste initiale vide                                                  | Fragments choisis par le lecteur                          |
+| Compteur rêves             | `{day, n}`, date UTC ; seuls les succès comptent                                                            | localStorage `billets-ouverts-dreams`                                              | Compteur modifiable/effaçable, pas une protection serveur |
+| Rêve produit / audio       | État React et lecteur audio temporaire ; non sauvegardés dans le fil                                        | `Worlds.tsx`                                                                       | Texte généré / audio traité par prestataire               |
+| Organique IA               | Deux usages documentés ; champs de modèles, prompts, limites et versions                                    | Notion ; lecture serveur par usage                                                 | Configuration éditoriale, jamais clés API                 |
+| Messages / audio           | Historique en mémoire React, enregistrement envoyé pour transcription                                       | Navigateur et prestataires                                                         | Contenu de conversation / voix                            |
 
 Pas de schéma SQL, migration ou base partagée. Clé locale : `billets-ouverts-v1`. Les choix universe/day/night, dose/quiet/interactive, paused et connected (simulation uniquement) sont enregistrés séparément dans `billets-ouverts-reader-v1`. Le fil démarre vide et devient personnel par récolte explicite ; les citations des glaçons proviennent de Résonances Notion ; seules Citation et Année sont exposées avec l’ID. `paused` subsiste dans les préférences historiques, mais aucun bouton Pause n’est affiché.
 
 ### 6.2 Champs ou questions collectés
 
-| Champ | Obligatoire | Validation / destination |
-|---|---|---|
-| Type de contribution | Oui, sélection initiale | note, commentaire, résonance, tangente ; file locale |
-| Texte | Oui dans le formulaire général | `required` HTML ; file locale |
-| URL | Oui pour une résonance | `type=url` ; file locale |
-| Nom ou pseudonyme | Oui dans le formulaire général | `required` HTML ; file locale |
-| E-mail | Non | `type=email` ; état du formulaire uniquement, non transmis à `addToQueue` |
-| Licence et modération | Oui | Checkbox `required` ; accord non stocké dans chaque contribution |
-| Consentement dialogue | Choix demandé | Décision persistée ; transcript non conservé |
-| Message / audio | Selon le mode | Message transmis à OpenRouter ; audio à Deepgram via le serveur |
+| Champ                 | Obligatoire                    | Validation / destination                                                  |
+| --------------------- | ------------------------------ | ------------------------------------------------------------------------- |
+| Type de contribution  | Oui, sélection initiale        | note, commentaire, résonance, tangente ; file locale                      |
+| Texte                 | Oui dans le formulaire général | `required` HTML ; file locale                                             |
+| URL                   | Oui pour une résonance         | `type=url` ; file locale                                                  |
+| Nom ou pseudonyme     | Oui dans le formulaire général | `required` HTML ; file locale                                             |
+| E-mail                | Non                            | `type=email` ; état du formulaire uniquement, non transmis à `addToQueue` |
+| Licence et modération | Oui                            | Checkbox `required` ; accord non stocké dans chaque contribution          |
+| Consentement dialogue | Choix demandé                  | Décision persistée ; transcript non conservé                              |
+| Message / audio       | Selon le mode                  | Message transmis à OpenRouter ; audio à Deepgram via le serveur           |
 
 ### 6.3 Entrées et sorties
 
@@ -196,12 +196,12 @@ Notion est lu en blocs structurés à IDs stables : les nouveaux avis et retours
 
 ### 6.4 Intégrations et contrats externes
 
-| Service | Usage / contrat | Authentification côté serveur | Échec |
-|---|---|---|---|
-| Notion | Lecture `/v1/pages/{id}` et `/v1/blocks/{id}/children`, pagination ; version `2025-09-03` | `NOTION_API_KEY`, Bearer direct vers `api.notion.com` ; pas de gateway | Secours fictif pour l’ensemble du billet |
-| OpenRouter | Dialogue et rêve : POST `/api/v1/chat/completions`, `openai/gpt-4o-mini` ; rêve : température 0,9, 700 jetons max | `OPENROUTER_API_KEY`, Bearer | Message d’indisponibilité / erreur |
-| Deepgram | POST `/v1/listen?model=nova-2&language=fr&smart_format=true` | `DEEPGRAM_API_KEY`, Token | Retour au texte pour les erreurs gérées |
-| Gradium | POST `https://eu.api.gradium.ai/api/post/speech/tts`, WAV | `GRADIUM_API_KEY`, `x-api-key` | Retour au texte |
+| Service    | Usage / contrat                                                                                                   | Authentification côté serveur                                          | Échec                                    |
+| ---------- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------- |
+| Notion     | Lecture `/v1/pages/{id}` et `/v1/blocks/{id}/children`, pagination ; version `2025-09-03`                         | `NOTION_API_KEY`, Bearer direct vers `api.notion.com` ; pas de gateway | Secours fictif pour l’ensemble du billet |
+| OpenRouter | Dialogue et rêve : POST `/api/v1/chat/completions`, `openai/gpt-4o-mini` ; rêve : température 0,9, 700 jetons max | `OPENROUTER_API_KEY`, Bearer                                           | Message d’indisponibilité / erreur       |
+| Deepgram   | POST `/v1/listen?model=nova-2&language=fr&smart_format=true`                                                      | `DEEPGRAM_API_KEY`, Token                                              | Retour au texte pour les erreurs gérées  |
+| Gradium    | POST `https://eu.api.gradium.ai/api/post/speech/tts`, WAV                                                         | `GRADIUM_API_KEY`, `x-api-key`                                         | Retour au texte                          |
 
 Preuve : `src/lib/api.functions.ts`. Les bases découvertes pendant l’intégration ne sont pas toutes consommées : le code actuel suit les relations du billet, pas une recherche globale des bases.
 
@@ -220,16 +220,16 @@ Preuve : `src/lib/api.functions.ts`. Les bases découvertes pendant l’intégra
 
 Versions déclarées dans `package.json` (les plages ne sont pas des versions installées garanties) :
 
-| Couche | Technologie | Rôle |
-|---|---|---|
-| Interface | React `^19.2.0` | Lecture et interactions |
-| Framework | TanStack Start `1.168.60`, Router `1.170.41`, Query `^5.101.1` | Routes, SSR, fonctions serveur et cache |
-| Styles | Tailwind `^4.2.1`, Radix UI, Lucide | Tokens, panneaux et contrôles |
-| Outils | Vite `8.1.5`, TypeScript `^5.8.3`, Bun / `bun.lock` | Développement et dépendances |
-| Tests / qualité | Vitest `^4.1.10`, Testing Library, ESLint, Prettier | Vérification |
-| Données | Notion + localStorage | Éditorial entrant et état du prototype |
-| Authentification | Aucune | Choix explicite du prototype |
-| Cible d’exécution | Lovable, runtime serveur compatible Worker | Cible configurée Cloudflare ; déploiement actuel non vérifié |
+| Couche            | Technologie                                                    | Rôle                                                         |
+| ----------------- | -------------------------------------------------------------- | ------------------------------------------------------------ |
+| Interface         | React `^19.2.0`                                                | Lecture et interactions                                      |
+| Framework         | TanStack Start `1.168.60`, Router `1.170.41`, Query `^5.101.1` | Routes, SSR, fonctions serveur et cache                      |
+| Styles            | Tailwind `^4.2.1`, Radix UI, Lucide                            | Tokens, panneaux et contrôles                                |
+| Outils            | Vite `8.1.5`, TypeScript `^5.8.3`, Bun / `bun.lock`            | Développement et dépendances                                 |
+| Tests / qualité   | Vitest `^4.1.10`, Testing Library, ESLint, Prettier            | Vérification                                                 |
+| Données           | Notion + localStorage                                          | Éditorial entrant et état du prototype                       |
+| Authentification  | Aucune                                                         | Choix explicite du prototype                                 |
+| Cible d’exécution | Lovable, runtime serveur compatible Worker                     | Cible configurée Cloudflare ; déploiement actuel non vérifié |
 
 ### 7.2 Flux principal
 
@@ -278,24 +278,24 @@ Lire `index.tsx` pour l’assemblage et les limites des variantes, `api.function
 
 ### 7.5 Décisions d’architecture
 
-| Décision | Raison / conséquence | Preuve |
-|---|---|---|
-| localStorage, sans comptes ni Cloud | Prototype rapide ; données isolées par navigateur | `AGENTS.md`, `store.ts`, brief |
-| APIs via fonctions serveur | Garder les clés hors du navigateur | `api.functions.ts` |
+| Décision                              | Raison / conséquence                                              | Preuve                          |
+| ------------------------------------- | ----------------------------------------------------------------- | ------------------------------- |
+| localStorage, sans comptes ni Cloud   | Prototype rapide ; données isolées par navigateur                 | `AGENTS.md`, `store.ts`, brief  |
+| APIs via fonctions serveur            | Garder les clés hors du navigateur                                | `api.functions.ts`              |
 | Notion direct et relations explicites | Connexion réelle au billet ; le connecteur initial a été remplacé | `AGENTS.md`, `api.functions.ts` |
-| Panneau de matériaux / versions | Garder l’en-tête et la lecture épurés | `RelatedPanel.tsx` |
-| Utilitaire de propriétés browser-safe | Préserver les URL GIF originales et tester le consentement | `notion-properties.ts` |
+| Panneau de matériaux / versions       | Garder l’en-tête et la lecture épurés                             | `RelatedPanel.tsx`              |
+| Utilitaire de propriétés browser-safe | Préserver les URL GIF originales et tester le consentement        | `notion-properties.ts`          |
 
 ### 7.6 Écarts entre intention et réalité
 
-| Sujet | Intention | Réalité / arbitrage |
-|---|---|---|
-| Notion | Connecteur dans le plan initial | Clé d’intégration directe, décision ultérieure |
-| Dialogue conservé | Conservation avec accord | Décision seule persistée ; aucun transcript sauvegardé |
-| Voix live | Transcription en direct | Transcription après arrêt, statut « Écoute… » pendant l’enregistrement |
-| Résonances de contexte | Matériaux validés liés | Seules les résonances approuvées localement + carnet entrent au dialogue |
-| Modération | Vue du billet courant | Tableau fictif ; file locale non sécurisée |
-| Versions / généalogie / marginalia | Relations éditoriales complètes | Données encore hybrides ou fictives |
+| Sujet                              | Intention                       | Réalité / arbitrage                                                      |
+| ---------------------------------- | ------------------------------- | ------------------------------------------------------------------------ |
+| Notion                             | Connecteur dans le plan initial | Clé d’intégration directe, décision ultérieure                           |
+| Dialogue conservé                  | Conservation avec accord        | Décision seule persistée ; aucun transcript sauvegardé                   |
+| Voix live                          | Transcription en direct         | Transcription après arrêt, statut « Écoute… » pendant l’enregistrement   |
+| Résonances de contexte             | Matériaux validés liés          | Seules les résonances approuvées localement + carnet entrent au dialogue |
+| Modération                         | Vue du billet courant           | Tableau fictif ; file locale non sécurisée                               |
+| Versions / généalogie / marginalia | Relations éditoriales complètes | Données encore hybrides ou fictives                                      |
 
 ### 7.7 Reprise précise par Cursor — instantané du 2026-10-13
 
@@ -303,14 +303,14 @@ Lire `index.tsx` pour l’assemblage et les limites des variantes, `api.function
 
 **Ordre de lecture du dépôt :** `AGENTS.md`, ce README (4–9 et 11), `STORY.md`, `CHANGELOG.md`, puis `NOTION-CURSOR-AUDIT.md` et `NOTION-IA-BASE.md`. Le plan de six lots reste une intention historique ; les paragraphes « en attente » des anciens lots dans le changelog ne décrivent pas l’état courant.
 
-| Zone à reprendre | Fichiers / contrat à préserver |
-|---|---|
-| Cadre et continuité | `ReaderContext.tsx`, `ReaderSidebar.tsx`, `__root.tsx`, `reader-preferences.ts` : Outlet partagé, préférences après hydration, sidebar/tiroir, GIF et images fixes via `.asset.json` |
-| Lecture intacte | `index.tsx`, `EditorialArticle.tsx`, `notion-editorial.ts`, `PrototypePassages.tsx` : blocs/IDs stables, quiet sans ajouts applicatifs, callout réautorisé et portes |
-| Fil personnel | `store.ts`, `traces.ts`, `Passage.tsx` : version 2, compatibilité des anciennes traces non sélectionnées, recherche normalisée, doublons refusés, retour au bloc pour les traces du billet |
-| Mondes | `Worlds.tsx`, `IceWorld.tsx`, `ice-quotes.ts`, `api.functions.ts`, `styles.css` : scène R3F paresseuse, Citation + Année Résonances ; caméra flottante, lecture/récolte, overlay limité au billet, sidebar intacte ; nuit après sélection explicite, retour/focus/scroll. Citations identifiées par ID Notion, sans passage d’origine dans le billet |
-| IA exécutée | `api.functions.ts`, `ai-config.ts`, `ai-settings.ts`, `ai-settings-query.ts` : réglages Notion par usage, validation et secours `DREAM_AI`/`DIALOGUE_AI`, clés côté serveur, voix Notion ou variable/défaut ; pas de gateway IA Lovable |
-| Vérifications | 36 tests de propriétés, éditorial, préférences, traces, article, routage et réglages IA ; rêve et dialogue réels vérifiés, pas de test complet du quota/audio |
+| Zone à reprendre    | Fichiers / contrat à préserver                                                                                                                                                                                                                                                                                                                       |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Cadre et continuité | `ReaderContext.tsx`, `ReaderSidebar.tsx`, `__root.tsx`, `reader-preferences.ts` : Outlet partagé, préférences après hydration, sidebar/tiroir, GIF et images fixes via `.asset.json`                                                                                                                                                                 |
+| Lecture intacte     | `index.tsx`, `EditorialArticle.tsx`, `notion-editorial.ts`, `PrototypePassages.tsx` : blocs/IDs stables, quiet sans ajouts applicatifs, callout réautorisé et portes                                                                                                                                                                                 |
+| Fil personnel       | `store.ts`, `traces.ts`, `Passage.tsx` : version 2, compatibilité des anciennes traces non sélectionnées, recherche normalisée, doublons refusés, retour au bloc pour les traces du billet                                                                                                                                                           |
+| Mondes              | `Worlds.tsx`, `IceWorld.tsx`, `ice-quotes.ts`, `api.functions.ts`, `styles.css` : scène R3F paresseuse, Citation + Année Résonances ; caméra flottante, lecture/récolte, overlay limité au billet, sidebar intacte ; nuit après sélection explicite, retour/focus/scroll. Citations identifiées par ID Notion, sans passage d’origine dans le billet |
+| IA exécutée         | `api.functions.ts`, `ai-config.ts`, `ai-settings.ts`, `ai-settings-query.ts` : réglages Notion par usage, validation et secours `DREAM_AI`/`DIALOGUE_AI`, clés côté serveur, voix Notion ou variable/défaut ; pas de gateway IA Lovable                                                                                                              |
+| Vérifications       | 36 tests de propriétés, éditorial, préférences, traces, article, routage et réglages IA ; rêve et dialogue réels vérifiés, pas de test complet du quota/audio                                                                                                                                                                                        |
 
 **Organique IA : branchée et relue en serveur.** Base : https://app.notion.com/p/00558b658e6f49f69a5049c0602d643e ; data source `c66462b5-fbf0-404d-9527-1a96b864bdf5`. Champs : Clé (titre), Usage, Actif, Modèle, Modèle de secours, Prompt système, Température, Jetons max, Mots min/max, Traces max, Usages par jour, Voix, Version, Notes. Les usages `reve.nuit` et `dialogue.passage` sont chargés à chaque génération et demande vocale ; `Actif=false` bloque l’appel du prestataire. Modèle secours distinct essayé si le principal échoue. Notion indisponible (délai 5 secondes), ligne absente/ambiguë : valeurs actuelles en dur ; champ invalide : repli individuel. Limites du rêve exposées sans prompt via `getDreamSettings`, actualisées à l’ouverture/retour de focus et relues au lancement ; traces également revalidées serveur (maximum dur 5). Quota quotidien uniquement local UTC, pas de nouveau quota dialogue. Voix : Notion puis variable serveur puis défaut. Version/Notes restent documentaires. Contrat détaillé : [NOTION-IA-BASE.md](NOTION-IA-BASE.md).
 
@@ -339,27 +339,27 @@ Le sandbox Lovable sert actuellement l’application sur `http://localhost:8080`
 
 ### 8.3 Variables d’environnement
 
-| Variable | Requise pour | Portée / provenance |
-|---|---|---|
-| `NOTION_API_KEY` | Article réel | Serveur ; intégration Notion autorisée sur les pages liées |
-| `OPENROUTER_API_KEY` | Dialogue et rêve de nuit | Serveur ; OpenRouter |
-| `DEEPGRAM_API_KEY` | Transcription | Serveur ; Deepgram |
-| `GRADIUM_API_KEY` | Synthèse vocale | Serveur ; Gradium |
-| `GRADIUM_VOICE_ID` | Choix de voix facultatif | Serveur ; voix par défaut prévue dans le code |
+| Variable             | Requise pour             | Portée / provenance                                        |
+| -------------------- | ------------------------ | ---------------------------------------------------------- |
+| `NOTION_API_KEY`     | Article réel             | Serveur ; intégration Notion autorisée sur les pages liées |
+| `OPENROUTER_API_KEY` | Dialogue et rêve de nuit | Serveur ; OpenRouter                                       |
+| `DEEPGRAM_API_KEY`   | Transcription            | Serveur ; Deepgram                                         |
+| `GRADIUM_API_KEY`    | Synthèse vocale          | Serveur ; Gradium                                          |
+| `GRADIUM_VOICE_ID`   | Choix de voix facultatif | Serveur ; voix par défaut prévue dans le code              |
 
 `NOTION_PAGE_ID` du plan initial n’est pas utilisé : la page actuelle est fixée dans le code. Présence des secrets non réinspectée dans cette session documentaire. Clé OpenRouter actualisée et essai réel réussi rapportés dans la session précédente ; aucun secret copié dans ces documents.
 
 ### 8.4 Commandes usuelles
 
-| Action | Commande existante | État de cette session |
-|---|---|---|
-| Développement | `bun run dev` | Serveur déjà géré par Lovable ; non redémarré |
-| Lint | `bun run lint` | Échec historique, non rejoué le 2026-10-13 |
-| Tests | `bunx vitest run` ou `bun run test` | 40 tests réussis dans 8 fichiers le 2026-10-13 |
-| Typecheck | Pas de script dédié | Non exécuté ; contrôles gérés par Lovable |
-| Build | `bun run build` | Script présent, non exécuté manuellement |
-| Preview de build | `bun run preview` | Non exécuté |
-| Format | `bun run format` | Non exécuté ; éviter un reformatage global pour une demande documentaire |
+| Action           | Commande existante                  | État de cette session                                                    |
+| ---------------- | ----------------------------------- | ------------------------------------------------------------------------ |
+| Développement    | `bun run dev`                       | Serveur déjà géré par Lovable ; non redémarré                            |
+| Lint             | `bun run lint`                      | Échec historique, non rejoué le 2026-10-13                               |
+| Tests            | `bunx vitest run` ou `bun run test` | 40 tests réussis dans 8 fichiers le 2026-10-13                           |
+| Typecheck        | Pas de script dédié                 | Non exécuté ; contrôles gérés par Lovable                                |
+| Build            | `bun run build`                     | Script présent, non exécuté manuellement                                 |
+| Preview de build | `bun run preview`                   | Non exécuté                                                              |
+| Format           | `bun run format`                    | Non exécuté ; éviter un reformatage global pour une demande documentaire |
 
 ## 9. Tests, qualité et preuves
 
@@ -376,16 +376,17 @@ Tests ciblés : couvertures URL/fichiers/GIF, consentement des crédits, route d
 
 ### Vérifications historiques de la première rédaction — 2026-10-12
 
-| Vérification | Méthode | Résultat | Date |
-|---|---|---|---|
-| Tests | `bunx vitest run` | Réussi : 2 fichiers, 6 tests | 2026-10-12 |
-| Lint | `bun run lint` | Échec : 189 erreurs, 6 avertissements ; 188 erreurs de formatage corrigeables automatiquement, une erreur d’expression inutilisée | 2026-10-12 |
-| Typecheck | Non exécuté | Interdit manuellement dans le sandbox ; aucun succès actuel revendiqué | 2026-10-12 |
-| Build | Contrôle automatique Lovable | Réussi après rédaction : journal `build OK` à 18:48:28 UTC ; non exécuté manuellement | 2026-10-12 |
-| Parcours / revue visuelle | Non rejoués | Documentation seule ; couverture, panneau et changement de version vérifiés dans la session précédente, pas une preuve actuelle IA | 2026-10-12 |
-| Documentation | Contrôle des liens locaux, blocs Markdown, rubriques et marqueurs | Réussi : trois documents, seize rubriques README, marqueurs Notion présents, aucun champ de modèle non remplacé | 2026-10-12 |
+| Vérification              | Méthode                                                           | Résultat                                                                                                                           | Date       |
+| ------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| Tests                     | `bunx vitest run`                                                 | Réussi : 2 fichiers, 6 tests                                                                                                       | 2026-10-12 |
+| Lint                      | `bun run lint`                                                    | Échec : 189 erreurs, 6 avertissements ; 188 erreurs de formatage corrigeables automatiquement, une erreur d’expression inutilisée  | 2026-10-12 |
+| Typecheck                 | Non exécuté                                                       | Interdit manuellement dans le sandbox ; aucun succès actuel revendiqué                                                             | 2026-10-12 |
+| Build                     | Contrôle automatique Lovable                                      | Réussi après rédaction : journal `build OK` à 18:48:28 UTC ; non exécuté manuellement                                              | 2026-10-12 |
+| Parcours / revue visuelle | Non rejoués                                                       | Documentation seule ; couverture, panneau et changement de version vérifiés dans la session précédente, pas une preuve actuelle IA | 2026-10-12 |
+| Documentation             | Contrôle des liens locaux, blocs Markdown, rubriques et marqueurs | Réussi : trois documents, seize rubriques README, marqueurs Notion présents, aucun champ de modèle non remplacé                    | 2026-10-12 |
 
 ### Vérification initiale lot 5 — 2026-10-13 (avant activation IA)
+
 Monde jour : 15 glaçons rendus, récolte d'une citation dans le fil, fermeture et retour au texte exact. Monde nuit : traces choisies listées, « Lancer le dé » actif, prompt et limites affichés. Aucun pageerror. Dix tests unitaires sur les traces (citation, recherche, sélection, compatibilité legacy). Aucune écriture Notion, aucun appel IA.
 
 ### Activation IA et Notion — 2026-10-13 (preuve antérieure rapportée)
@@ -412,11 +413,11 @@ Notion lu sans écriture : 14 quotes, 88 paragraphes, 6 titres, 2 images, 3 él�
 
 ## 10. Déploiement et exploitation
 
-| Environnement | URL | État |
-|---|---|---|
-| Local Lovable | http://localhost:8080 | Serveur fourni par l’environnement |
-| Preview | URL de la section 3 | Disponible dans le projet ; accès externe non retesté |
-| URL publiée fournie | https://billets-ouverts.lovable.app | Version déployée et accès externe non contrôlés ici |
+| Environnement       | URL                                 | État                                                  |
+| ------------------- | ----------------------------------- | ----------------------------------------------------- |
+| Local Lovable       | http://localhost:8080               | Serveur fourni par l’environnement                    |
+| Preview             | URL de la section 3                 | Disponible dans le projet ; accès externe non retesté |
+| URL publiée fournie | https://billets-ouverts.lovable.app | Version déployée et accès externe non contrôlés ici   |
 
 Aucune publication déclenchée pendant cette mise à jour ; publication via Lovable uniquement après décision explicite. Self-hosting Coolify envisagé, non mis en place (voir 7.7). Aucune migration à appliquer. Rollback, monitoring de production, sauvegardes et responsable d’astreinte : non définis/vérifiés. Le stockage local n’est pas une sauvegarde partagée. Les journaux Lovable sont des signaux de développement, pas un service d’exploitation prouvé.
 
@@ -434,14 +435,14 @@ Archivage des dialogues hors périmètre ; variantes éditoriales, marginalia No
 
 ### 11.3 Bugs et dette connus
 
-| Sujet | Impact | Contournement / prochaine vérification |
-|---|---|---|
-| `n is not a function`, signalé auparavant | Écran vide possible | Non reproduit ; modifications défensives, résolution définitive non prouvée |
-| Lint en échec | Qualité / automatisation | Session de correction distincte, pas de changement de code ici |
-| Anciens avis positionnels | Les avis antérieurs en pN ne sont pas remappés arbitrairement | Les nouveaux avis Notion utilisent les IDs stables des blocs ; secours et modération restent positionnels |
-| Notes Notion et fragments | Commentaires refusés ; repli sans lignes actuelles | Trois repères approuvés, activation reportée ; notes de secours non affichées sur le billet Notion |
-| Appels réseau du dialogue | Erreurs désormais récupérées et état occupé libéré | Vérifier avec les testeurs les conditions réseau et microphone |
-| Conservation du dialogue | Option trompeuse retirée, échange temporaire explicitement annoncé | Archivage partagé hors périmètre |
+| Sujet                                     | Impact                                                             | Contournement / prochaine vérification                                                                    |
+| ----------------------------------------- | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| `n is not a function`, signalé auparavant | Écran vide possible                                                | Non reproduit ; modifications défensives, résolution définitive non prouvée                               |
+| Lint en échec                             | Qualité / automatisation                                           | Session de correction distincte, pas de changement de code ici                                            |
+| Anciens avis positionnels                 | Les avis antérieurs en pN ne sont pas remappés arbitrairement      | Les nouveaux avis Notion utilisent les IDs stables des blocs ; secours et modération restent positionnels |
+| Notes Notion et fragments                 | Commentaires refusés ; repli sans lignes actuelles                 | Trois repères approuvés, activation reportée ; notes de secours non affichées sur le billet Notion        |
+| Appels réseau du dialogue                 | Erreurs désormais récupérées et état occupé libéré                 | Vérifier avec les testeurs les conditions réseau et microphone                                            |
+| Conservation du dialogue                  | Option trompeuse retirée, échange temporaire explicitement annoncé | Archivage partagé hors périmètre                                                                          |
 
 ### 11.4 Prochaines étapes / arbitrages actuels
 
@@ -466,14 +467,14 @@ Connexion Notion initiale remplacée par l’accès direct ; erreur React minifi
 
 ### 12.3 Métriques clés
 
-| Métrique | Valeur / définition | Source / date |
-|---|---|---|
-| Routes de contenu | 2 | Code relu le 2026-10-12 |
-| Tests | 40 réussis dans 8 fichiers | Vitest, 2026-10-13, préparation des essais |
-| Lint | 189 erreurs, 6 avertissements | ESLint, 2026-10-12 |
-| Passages Notion | 108 éléments de passage rendus | Navigateur, 2026-10-13 |
-| Budget | Initial 4,20 $, jauge 30 $ ; aucune dépense réelle déduite | `store.ts`, `Dialogue.tsx` |
-| Usage, coût réel, durée de développement | Non mesurés / à confirmer | Aucun rapport vérifié |
+| Métrique                                 | Valeur / définition                                        | Source / date                              |
+| ---------------------------------------- | ---------------------------------------------------------- | ------------------------------------------ |
+| Routes de contenu                        | 2                                                          | Code relu le 2026-10-12                    |
+| Tests                                    | 40 réussis dans 8 fichiers                                 | Vitest, 2026-10-13, préparation des essais |
+| Lint                                     | 189 erreurs, 6 avertissements                              | ESLint, 2026-10-12                         |
+| Passages Notion                          | 108 éléments de passage rendus                             | Navigateur, 2026-10-13                     |
+| Budget                                   | Initial 4,20 $, jauge 30 $ ; aucune dépense réelle déduite | `store.ts`, `Dialogue.tsx`                 |
+| Usage, coût réel, durée de développement | Non mesurés / à confirmer                                  | Aucun rapport vérifié                      |
 
 ### 12.4 Hypothèses à tester
 
@@ -595,7 +596,6 @@ L’article s’ouvre sans clé ; GIF d’origine conservé ; avis remplaçable 
 - Section 7.7 pour reprendre dans Cursor : contrats, fichiers, réglages encore dispersés, quotas locaux, pistes Notion utiles et limites Coolify.
 - Prompt de régénération et brouillon Notion actualisés ; aucun envoi de fiche, aucune modification Cursor ou publication.
 - Suite actuelle : 27 tests réussis, 6 fichiers ; preuves historiques séparées, voix/API/quota non rejoués.
-
 
 ### 2026-10-12 — Lot 2, grammaire Notion
 

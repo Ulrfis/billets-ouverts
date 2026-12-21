@@ -15,7 +15,12 @@ describe("local dream allowance", () => {
     expect(dreamCount('{"day":"2026-10-13","n":3}', "2026-10-13")).toBe(3);
   });
   it("ignores malformed and negative counters", () => {
-    for (const raw of ['null', '{', '{"day":"2026-10-13","n":-2}', '{"day":"2026-10-13","n":"3"}']) {
+    for (const raw of [
+      "null",
+      "{",
+      '{"day":"2026-10-13","n":-2}',
+      '{"day":"2026-10-13","n":"3"}',
+    ]) {
       expect(dreamCount(raw, "2026-10-13")).toBe(0);
     }
   });

@@ -14,11 +14,11 @@ Les blocs existants sont rendus avec leurs identifiants, liens et mise en forme.
 
 ### Trois fragments candidats
 
-| Extrait proposé | Mot-clé proposé | Validation requise |
-|---|---|---|
-| « une énorme photocopieuse » | Distribution | Vérifier l’extrait exact et confirmer le bloc cible |
-| « coup de réglementations » | Réglementation | Vérifier l’extrait exact et confirmer le bloc cible |
-| « Walking the Edit » | Expérience | Vérifier l’extrait exact et confirmer le bloc cible |
+| Extrait proposé              | Mot-clé proposé | Validation requise                                  |
+| ---------------------------- | --------------- | --------------------------------------------------- |
+| « une énorme photocopieuse » | Distribution    | Vérifier l’extrait exact et confirmer le bloc cible |
+| « coup de réglementations »  | Réglementation  | Vérifier l’extrait exact et confirmer le bloc cible |
+| « Walking the Edit »         | Expérience      | Vérifier l’extrait exact et confirmer le bloc cible |
 
 Les extraits ne sont jamais injectés dans le texte. Si l’extrait manque ou apparaît plusieurs fois dans le bloc cible, aucun repère n’est affiché. La collecte personnelle appartient au lot 3, pas à ce lot.
 

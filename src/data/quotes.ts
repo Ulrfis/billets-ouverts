@@ -15,17 +15,33 @@ export const EXAMPLE_QUOTES: Quote[] = [
   { id: "g2", text: "Ce que l’on garde continue de bouger.", keywords: ["trace", "mouvement"] },
   { id: "g3", text: "La lenteur est une forme d’attention.", keywords: ["lenteur", "attention"] },
   { id: "g4", text: "Un texte ouvert ne se termine pas, il se prolonge.", keywords: ["ouverture"] },
-  { id: "g5", text: "Les idées ne nous appartiennent pas, elles nous traversent.", keywords: ["idées", "traverse"] },
-  { id: "g6", text: "Regarder ensemble, ce n’est pas regarder la même chose.", keywords: ["regard"] },
+  {
+    id: "g5",
+    text: "Les idées ne nous appartiennent pas, elles nous traversent.",
+    keywords: ["idées", "traverse"],
+  },
+  {
+    id: "g6",
+    text: "Regarder ensemble, ce n’est pas regarder la même chose.",
+    keywords: ["regard"],
+  },
   { id: "g7", text: "La page est un lieu où l’on peut revenir.", keywords: ["page", "lieu"] },
   { id: "g8", text: "Une digression est une manière de rester fidèle.", keywords: ["digression"] },
-  { id: "g9", text: "Le silence d’un texte fait partie de sa voix.", keywords: ["silence", "voix"] },
+  {
+    id: "g9",
+    text: "Le silence d’un texte fait partie de sa voix.",
+    keywords: ["silence", "voix"],
+  },
   { id: "g10", text: "On n’entre jamais deux fois dans la même lecture.", keywords: ["lecture"] },
   { id: "g11", text: "La marge est une promesse de dialogue.", keywords: ["marge", "dialogue"] },
   { id: "g12", text: "Un fragment gardé devient une carte.", keywords: ["fragment", "carte"] },
   { id: "g13", text: "La nuit rend les mots plus visibles.", keywords: ["nuit"] },
   { id: "g14", text: "Toute archive rêve d’être relue autrement.", keywords: ["archive", "rêve"] },
-  { id: "g15", text: "Le web est un cinéma qui attend ses spectateurs.", keywords: ["web", "cinéma"] },
+  {
+    id: "g15",
+    text: "Le web est un cinéma qui attend ses spectateurs.",
+    keywords: ["web", "cinéma"],
+  },
 ];
 
 export const DREAM_PROMPT =

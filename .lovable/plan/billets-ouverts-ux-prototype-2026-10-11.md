@@ -5,11 +5,13 @@ A single French article page, "Et si… le cinéma embrassait le web ?", with al
 ## What gets built
 
 **Article page (at `/`)**
+
 - About 1200 words of invented French essay text, in 5 sections, each split into numbered passages.
 - Calm magazine layout: a wide reading column, the right margin kept for marginalia, no sidebar.
 - Footer with the CC BY-NC-SA 4.0 notice.
 
 **Interactions**
+
 1. **Avis**: a discreet marker appears on each passage on hover or tap. It offers 4 reactions. Counts show only after you react. A thin margin line marks passages that are getting reactions. A new reaction replaces your previous one (stored in localStorage).
 2. **Commentaire**: an optional "Pourquoi ?" field appears after an avis. Submitting sends it to the moderation queue and shows the confirmation message.
 3. **Tangente**: from an avis or comment, you can either open a Dialogue seeded with the passage and your reaction, or propose a public tangent, which goes to the moderation queue.
@@ -22,17 +24,20 @@ A single French article page, "Et si… le cinéma embrassait le web ?", with al
 10. **Modération**: a `/moderation` page showing avis counts per passage and the queue of pending items, with Approuver/Rejeter buttons. Approved résonances feed into the Dialogue context.
 
 **Look and feel**
+
 - Fonts: Playfair Display for titles, Roboto for body text, Oswald for small labels.
 - Colors: blue #1e73be, accents #e06f0d / #dd9933 / #d3347b, greys as specified, all mapped to design tokens and kept to AA contrast.
 - Motion: soft transitions that turn off when reduced motion is preferred.
 
 ## Integrations and keys
+
 - **Notion**: uses Lovable's Notion connector, which replaces NOTION_TOKEN. A NOTION_PAGE_ID secret names the page. The page's text replaces the essay's passages, and the built-in mock text is used whenever the fetch fails or isn't set up.
 - **Keys**: OPENROUTER_API_KEY, DEEPGRAM_API_KEY and GRADIUM_API_KEY are stored as secrets and used only on the server.
 - **Missing keys**: a small status check tells the app which features are available. Without a key, that feature turns off with a short notice in French.
 - **No Lovable Cloud and no accounts**: avis, the moderation queue and consent are stored in localStorage only.
 
 ## Technical details
+
 - Routes: `src/routes/index.tsx` (article) and `src/routes/moderation.tsx`.
 - Data: `src/data/billet.ts` holds sections, passages, digressions, marginalia, versions, genealogy and carnet.
 - State: a small localStorage store (`src/lib/store.ts`) shared through a React hook.
