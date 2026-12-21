@@ -86,12 +86,15 @@ export function PassageBlock({
   const seed = SEED_AVIS[id] ?? {};
   const counts = (r: ReactionId) => (seed[r] ?? 0) + (mine === r ? 1 : 0);
   const notes = interactive && showNotes ? MARGINALIA.filter((n) => n.passageId === id) : [];
-  const digIds = interactive ? [...text.matchAll(/\[\[(\w+)\|/g)].flatMap((x) => x[1] && digs[x[1]] ? [x[1]] : []) : [];
+  const digIds = interactive
+    ? [...text.matchAll(/\[\[(\w+)\|/g)].flatMap((x) => (x[1] && digs[x[1]] ? [x[1]] : []))
+    : [];
 
   const toggle = (d: string) =>
     setOpenDig((s) => {
       const n = new Set(s);
-      n.has(d) ? n.delete(d) : n.add(d);
+      if (n.has(d)) n.delete(d);
+      else n.add(d);
       return n;
     });
 
@@ -128,7 +131,11 @@ export function PassageBlock({
               <div className="font-label mb-1 text-xs text-ink">Digression · {digs[d]?.title}</div>
               {digs[d]?.body}
               <div>
-                <button type="button" onClick={() => toggle(d)} className="mt-2 text-sm text-primary underline">
+                <button
+                  type="button"
+                  onClick={() => toggle(d)}
+                  className="mt-2 text-sm text-primary underline"
+                >
                   Replier
                 </button>
               </div>
@@ -137,168 +144,257 @@ export function PassageBlock({
         </div>
       ))}
 
-      {interactive && <>
-      <div className="passage-controls">
-        <Button variant="ghost" size="icon" className="passage-sign" aria-label={`Actions du passage ${index}`} title={actionsOpen ? "Replier les actions" : "Actions du passage"} aria-expanded={actionsOpen} aria-controls={`actions-${id}`} onClick={() => setActionsOpen((v) => !v)}>
-          {actionsOpen ? <Minus aria-hidden /> : <Plus aria-hidden />}
-        </Button>
-      {actionsOpen && <div id={`actions-${id}`}>
-      <div className="passage-actions flex min-h-8 flex-wrap items-center gap-1">
-        <Button variant="ghost" size="icon"
-          type="button"
-          aria-label={mine ? `Votre avis : ${REACTIONS.find((r) => r.id === mine)?.label}` : "Réagir"}
-          title="Réagir"
-          aria-expanded={panel}
-          aria-controls={`avis-${id}`}
-          onClick={() => setPanel((v) => !v)}
-          className="text-muted-foreground"
-        >
-          <MessageCircle aria-hidden />
-        </Button>
-        <Button variant="ghost" size="icon"
-          type="button"
-          aria-label={kept ? "Gardé" : "Garder"}
-          title={kept ? "Gardé" : "Garder"}
-          aria-pressed={kept}
-          disabled={kept || !plain}
-          onClick={() => keepTrace({ kind: "passage", passageId: id, text: plain, excerpt: plain })}
-          className={kept ? "text-primary" : "text-muted-foreground"}
-        >
-          <Bookmark aria-hidden />
-        </Button>
-        <Button variant="ghost" size="icon"
-          type="button"
-          aria-label="Ajouter un mot-clé"
-          title="Ajouter un mot-clé"
-          aria-expanded={kwOpen}
-          onClick={() => setKwOpen((v) => !v)}
-          className="text-muted-foreground"
-        >
-          <Hash aria-hidden />
-        </Button>
-      </div>
-      {kwOpen && (
-        <form
-          className="mt-2 flex gap-2"
-          onSubmit={(e) => {
-            e.preventDefault();
-            if (!keyword.trim()) return;
-            keepTrace({ kind: "mot-clé", passageId: id, text: keyword.trim(), excerpt: plain.slice(0, 160) });
-            setKeyword("");
-            setKwOpen(false);
-          }}
-        >
-          <label htmlFor={`kw-${id}`} className="sr-only">Mot-clé pour ce passage</label>
-          <input id={`kw-${id}`} value={keyword} onChange={(e) => setKeyword(e.target.value)} placeholder="Un mot qui vous reste…" maxLength={60} className="flex-1 rounded-md border border-input bg-background px-2 py-1 text-sm" autoFocus />
-          <Button type="submit" size="sm" disabled={!keyword.trim()}>Garder</Button>
-        </form>
-      )}
-
-      {panel && (
-        <div id={`avis-${id}`} className="animate-fade-rise mt-2 rounded-md border border-border bg-card p-4 shadow-sm">
-          <div role="group" aria-label="Donner un avis sur ce passage" className="flex flex-wrap gap-2">
-            {REACTIONS.map((r) => (
-              <button
-                key={r.id}
-                type="button"
-                aria-pressed={mine === r.id}
-                onClick={() => {
-                  setAvis(id, r.id);
-                  setSent(null);
-                }}
-                className={cn(
-                  "rounded-full border px-3 py-1 text-sm transition-colors",
-                  mine === r.id ? toneClass[r.tone] : "border-border text-muted-foreground hover:border-primary",
+      {interactive && (
+        <>
+          <div className="passage-controls">
+            <Button
+              variant="ghost"
+              size="icon"
+              className="passage-sign"
+              aria-label={`Actions du passage ${index}`}
+              title={actionsOpen ? "Replier les actions" : "Actions du passage"}
+              aria-expanded={actionsOpen}
+              aria-controls={`actions-${id}`}
+              onClick={() => setActionsOpen((v) => !v)}
+            >
+              {actionsOpen ? <Minus aria-hidden /> : <Plus aria-hidden />}
+            </Button>
+            {actionsOpen && (
+              <div id={`actions-${id}`}>
+                <div className="passage-actions flex min-h-8 flex-wrap items-center gap-1">
+                  <Button
+                    variant="ghost"
+                    size="icon"
+                    type="button"
+                    aria-label={
+                      mine
+                        ? `Votre avis : ${REACTIONS.find((r) => r.id === mine)?.label}`
+                        : "Réagir"
+                    }
+                    title="Réagir"
+                    aria-expanded={panel}
+                    aria-controls={`avis-${id}`}
+                    onClick={() => setPanel((v) => !v)}
+                    className="text-muted-foreground"
+                  >
+                    <MessageCircle aria-hidden />
+                  </Button>
+                  <Button
+                    variant="ghost"
+                    size="icon"
+                    type="button"
+                    aria-label={kept ? "Gardé" : "Garder"}
+                    title={kept ? "Gardé" : "Garder"}
+                    aria-pressed={kept}
+                    disabled={kept || !plain}
+                    onClick={() =>
+                      keepTrace({ kind: "passage", passageId: id, text: plain, excerpt: plain })
+                    }
+                    className={kept ? "text-primary" : "text-muted-foreground"}
+                  >
+                    <Bookmark aria-hidden />
+                  </Button>
+                  <Button
+                    variant="ghost"
+                    size="icon"
+                    type="button"
+                    aria-label="Ajouter un mot-clé"
+                    title="Ajouter un mot-clé"
+                    aria-expanded={kwOpen}
+                    onClick={() => setKwOpen((v) => !v)}
+                    className="text-muted-foreground"
+                  >
+                    <Hash aria-hidden />
+                  </Button>
+                </div>
+                {kwOpen && (
+                  <form
+                    className="mt-2 flex gap-2"
+                    onSubmit={(e) => {
+                      e.preventDefault();
+                      if (!keyword.trim()) return;
+                      keepTrace({
+                        kind: "mot-clé",
+                        passageId: id,
+                        text: keyword.trim(),
+                        excerpt: plain.slice(0, 160),
+                      });
+                      setKeyword("");
+                      setKwOpen(false);
+                    }}
+                  >
+                    <label htmlFor={`kw-${id}`} className="sr-only">
+                      Mot-clé pour ce passage
+                    </label>
+                    <input
+                      id={`kw-${id}`}
+                      value={keyword}
+                      onChange={(e) => setKeyword(e.target.value)}
+                      placeholder="Un mot qui vous reste…"
+                      maxLength={60}
+                      className="flex-1 rounded-md border border-input bg-background px-2 py-1 text-sm"
+                      autoFocus
+                    />
+                    <Button type="submit" size="sm" disabled={!keyword.trim()}>
+                      Garder
+                    </Button>
+                  </form>
                 )}
-              >
-                {r.label}
-                {mine && <span className="ml-1.5 text-xs opacity-80">{counts(r.id)}</span>}
-              </button>
-            ))}
-          </div>
 
-          {mine && (
-            <div className="animate-fade-rise mt-4 space-y-3">
-              {sent ? (
-                <p role="status" className="text-sm text-primary">{sent}</p>
-              ) : (
-                <form
-                  onSubmit={(e) => {
-                    e.preventDefault();
-                    if (!comment.trim()) return;
-                    addToQueue({ kind: "commentaire", passageId: id, text: comment.trim() });
-                    setComment("");
-                    setSent(CONFIRM);
-                  }}
-                  className="space-y-2"
-                >
-                  <label htmlFor={`why-${id}`} className="text-sm font-medium text-ink">
-                    Pourquoi ? <span className="font-normal text-muted-foreground">(facultatif)</span>
-                  </label>
-                  <textarea
-                    id={`why-${id}`}
-                    value={comment}
-                    onChange={(e) => setComment(e.target.value)}
-                    rows={2}
-                    className="w-full rounded-md border border-input bg-background p-2 text-sm"
-                  />
-                  <button type="submit" className="rounded-md bg-primary px-3 py-1.5 text-sm text-primary-foreground disabled:opacity-50" disabled={!comment.trim()}>
-                    Envoyer
-                  </button>
-                </form>
-              )}
+                {panel && (
+                  <div
+                    id={`avis-${id}`}
+                    className="animate-fade-rise mt-2 rounded-md border border-border bg-card p-4 shadow-sm"
+                  >
+                    <div
+                      role="group"
+                      aria-label="Donner un avis sur ce passage"
+                      className="flex flex-wrap gap-2"
+                    >
+                      {REACTIONS.map((r) => (
+                        <button
+                          key={r.id}
+                          type="button"
+                          aria-pressed={mine === r.id}
+                          onClick={() => {
+                            setAvis(id, r.id);
+                            setSent(null);
+                          }}
+                          className={cn(
+                            "rounded-full border px-3 py-1 text-sm transition-colors",
+                            mine === r.id
+                              ? toneClass[r.tone]
+                              : "border-border text-muted-foreground hover:border-primary",
+                          )}
+                        >
+                          {r.label}
+                          {mine && (
+                            <span className="ml-1.5 text-xs opacity-80">{counts(r.id)}</span>
+                          )}
+                        </button>
+                      ))}
+                    </div>
 
-              <div className="flex flex-wrap gap-3 border-t border-border pt-3 text-sm">
-                <span className="font-label text-xs text-muted-foreground self-center">Tangente</span>
-                <button
-                  type="button"
-                  className="text-primary underline underline-offset-2"
-                  onClick={() =>
-                    onDialogue(id, `J'ai réagi « ${REACTIONS.find((r) => r.id === mine)?.label} » à ce passage.${comment ? " " + comment : ""}`)
-                  }
-                >
-                  Dialoguer à partir de mon avis
-                </button>
-                <button type="button" aria-expanded={tangent} className="text-orange underline underline-offset-2" onClick={() => setTangent((v) => !v)}>
-                  Proposer une tangente publique
-                </button>
-                <button type="button" className="text-muted-foreground underline underline-offset-2" onClick={() => onContribute(id)}>
-                  Contribuer…
-                </button>
+                    {mine && (
+                      <div className="animate-fade-rise mt-4 space-y-3">
+                        {sent ? (
+                          <p role="status" className="text-sm text-primary">
+                            {sent}
+                          </p>
+                        ) : (
+                          <form
+                            onSubmit={(e) => {
+                              e.preventDefault();
+                              if (!comment.trim()) return;
+                              addToQueue({
+                                kind: "commentaire",
+                                passageId: id,
+                                text: comment.trim(),
+                              });
+                              setComment("");
+                              setSent(CONFIRM);
+                            }}
+                            className="space-y-2"
+                          >
+                            <label htmlFor={`why-${id}`} className="text-sm font-medium text-ink">
+                              Pourquoi ?{" "}
+                              <span className="font-normal text-muted-foreground">
+                                (facultatif)
+                              </span>
+                            </label>
+                            <textarea
+                              id={`why-${id}`}
+                              value={comment}
+                              onChange={(e) => setComment(e.target.value)}
+                              rows={2}
+                              className="w-full rounded-md border border-input bg-background p-2 text-sm"
+                            />
+                            <button
+                              type="submit"
+                              className="rounded-md bg-primary px-3 py-1.5 text-sm text-primary-foreground disabled:opacity-50"
+                              disabled={!comment.trim()}
+                            >
+                              Envoyer
+                            </button>
+                          </form>
+                        )}
+
+                        <div className="flex flex-wrap gap-3 border-t border-border pt-3 text-sm">
+                          <span className="font-label text-xs text-muted-foreground self-center">
+                            Tangente
+                          </span>
+                          <button
+                            type="button"
+                            className="text-primary underline underline-offset-2"
+                            onClick={() =>
+                              onDialogue(
+                                id,
+                                `J'ai réagi « ${REACTIONS.find((r) => r.id === mine)?.label} » à ce passage.${comment ? " " + comment : ""}`,
+                              )
+                            }
+                          >
+                            Dialoguer à partir de mon avis
+                          </button>
+                          <button
+                            type="button"
+                            aria-expanded={tangent}
+                            className="text-orange underline underline-offset-2"
+                            onClick={() => setTangent((v) => !v)}
+                          >
+                            Proposer une tangente publique
+                          </button>
+                          <button
+                            type="button"
+                            className="text-muted-foreground underline underline-offset-2"
+                            onClick={() => onContribute(id)}
+                          >
+                            Contribuer…
+                          </button>
+                        </div>
+                        {tangent && (
+                          <form
+                            className="space-y-2"
+                            onSubmit={(e) => {
+                              e.preventDefault();
+                              if (!tangentText.trim()) return;
+                              addToQueue({
+                                kind: "tangente",
+                                passageId: id,
+                                text: tangentText.trim(),
+                              });
+                              setTangentText("");
+                              setTangent(false);
+                              setSent(CONFIRM);
+                            }}
+                          >
+                            <label htmlFor={`tan-${id}`} className="sr-only">
+                              Votre tangente
+                            </label>
+                            <textarea
+                              id={`tan-${id}`}
+                              value={tangentText}
+                              onChange={(e) => setTangentText(e.target.value)}
+                              placeholder="Une idée, une contre-proposition…"
+                              rows={2}
+                              className="w-full rounded-md border border-input bg-background p-2 text-sm"
+                            />
+                            <button
+                              type="submit"
+                              className="rounded-md bg-orange px-3 py-1.5 text-sm text-primary-foreground"
+                            >
+                              Proposer
+                            </button>
+                          </form>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                )}
               </div>
-              {tangent && (
-                <form
-                  className="space-y-2"
-                  onSubmit={(e) => {
-                    e.preventDefault();
-                    if (!tangentText.trim()) return;
-                    addToQueue({ kind: "tangente", passageId: id, text: tangentText.trim() });
-                    setTangentText("");
-                    setTangent(false);
-                    setSent(CONFIRM);
-                  }}
-                >
-                  <label htmlFor={`tan-${id}`} className="sr-only">Votre tangente</label>
-                  <textarea
-                    id={`tan-${id}`}
-                    value={tangentText}
-                    onChange={(e) => setTangentText(e.target.value)}
-                    placeholder="Une idée, une contre-proposition…"
-                    rows={2}
-                    className="w-full rounded-md border border-input bg-background p-2 text-sm"
-                  />
-                  <button type="submit" className="rounded-md bg-orange px-3 py-1.5 text-sm text-primary-foreground">
-                    Proposer
-                  </button>
-                </form>
-              )}
-            </div>
-          )}
-        </div>
+            )}
+          </div>
+        </>
       )}
-      </div>}
-      </div>
-      </>}
     </div>
   );
 }

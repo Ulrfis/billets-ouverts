@@ -1,6 +1,13 @@
 import { useSyncExternalStore } from "react";
 import type { ReactionId } from "@/data/billet";
-import { addTrace, normalizeTraces, removeTrace, toggleTraceSelection, TRACES_VERSION, type Trace } from "@/lib/traces";
+import {
+  addTrace,
+  normalizeTraces,
+  removeTrace,
+  toggleTraceSelection,
+  TRACES_VERSION,
+  type Trace,
+} from "@/lib/traces";
 
 export type QueueItem = {
   id: string;
@@ -24,7 +31,15 @@ type State = {
 };
 
 const KEY = "billets-ouverts-v1";
-const initial: State = { myAvis: {}, queue: [], consent: null, spent: 4.2, traces: [], tracesVersion: TRACES_VERSION, storageError: false };
+const initial: State = {
+  myAvis: {},
+  queue: [],
+  consent: null,
+  spent: 4.2,
+  traces: [],
+  tracesVersion: TRACES_VERSION,
+  storageError: false,
+};
 let state: State = initial;
 let loaded = false;
 const listeners = new Set<() => void>();
@@ -36,7 +51,13 @@ function load() {
     const raw = localStorage.getItem(KEY);
     if (raw) {
       const parsed = JSON.parse(raw);
-      state = { ...initial, ...parsed, traces: normalizeTraces(parsed?.traces), tracesVersion: TRACES_VERSION, storageError: false };
+      state = {
+        ...initial,
+        ...parsed,
+        traces: normalizeTraces(parsed?.traces),
+        tracesVersion: TRACES_VERSION,
+        storageError: false,
+      };
     }
   } catch {
     /* ignore */
@@ -90,7 +111,10 @@ export function setAvis(passageId: string, r: ReactionId) {
 }
 
 export function keepTrace(input: Omit<Trace, "id" | "createdAt">) {
-  setState((s) => ({ ...s, traces: addTrace(s.traces, input, crypto.randomUUID(), new Date().toISOString()) }));
+  setState((s) => ({
+    ...s,
+    traces: addTrace(s.traces, input, crypto.randomUUID(), new Date().toISOString()),
+  }));
 }
 
 export function forgetTrace(id: string) {

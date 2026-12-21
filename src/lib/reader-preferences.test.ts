@@ -3,7 +3,12 @@ import { DEFAULT_READER, readPreferences, switchUniverse } from "./reader-prefer
 
 describe("Reader preferences", () => {
   it("starts in the day, without distraction, without an account", () => {
-    expect(readPreferences(null)).toEqual({ universe: "day", dose: "quiet", paused: false, connected: false });
+    expect(readPreferences(null)).toEqual({
+      universe: "day",
+      dose: "quiet",
+      paused: false,
+      connected: false,
+    });
   });
   it("only switches universe when explicitly asked and preserves reading choices", () => {
     const start = { ...DEFAULT_READER, dose: "interactive" as const, connected: true };

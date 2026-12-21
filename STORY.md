@@ -43,12 +43,12 @@ Le plan approuvé est conservé dans `.lovable/plan/billets-ouverts-ux-prototype
 
 ### Tools Arsenal
 
-| Tool | Role |
-|---|---|
-| Lovable | Construction et preview du prototype |
-| Notion | Billet et matériaux éditoriaux liés |
-| OpenRouter | Réponses textuelles |
-| Deepgram / Gradium | Transcription / synthèse vocale |
+| Tool                | Role                                                    |
+| ------------------- | ------------------------------------------------------- |
+| Lovable             | Construction et preview du prototype                    |
+| Notion              | Billet et matériaux éditoriaux liés                     |
+| OpenRouter          | Réponses textuelles                                     |
+| Deepgram / Gradium  | Transcription / synthèse vocale                         |
 | Vitest / Playwright | Tests ciblés / vérifications antérieures d’interactions |
 
 ---
@@ -66,6 +66,7 @@ Les changements applicatifs visibles dans Git sont datés du 2026-10-11. Les ét
 **Tool**: Lovable.
 
 **Outcome**:
+
 - Routes `/` et `/moderation`, texte français de secours en cinq sections.
 - Avis, commentaires, propositions, digressions, notes, variantes et généalogie.
 - Store local `billets-ouverts-v1` : avis, file, consentement et estimation budgétaire.
@@ -88,6 +89,7 @@ Les changements applicatifs visibles dans Git sont datés du 2026-10-11. Les ét
 **Tool**: Lovable, OpenRouter, Deepgram, Gradium.
 
 **Outcome**:
+
 - Fonctions serveur `dialogueReply`, `transcribe`, `speak`, `getFeatureStatus` dans `src/lib/api.functions.ts`.
 - Modèle `openai/gpt-4o-mini`, transcription française après enregistrement, TTS WAV.
 - Choix de consentement, repli textuel pour les erreurs vocales gérées.
@@ -109,6 +111,7 @@ Les changements applicatifs visibles dans Git sont datés du 2026-10-11. Les ét
 **Tool**: Lovable et API Notion directe.
 
 **Outcome**:
+
 - Billet `3f651168-2fc3-8163-9bc3-f108577ca8b8` ; blocs paginés, titres et paragraphes.
 - Relations Carnet, Digressions, Résonances, Versions ; version non vide utilisée pour Relecture.
 - Ancres de digression injectées, secours fictif en cas d’absence/échec.
@@ -135,6 +138,7 @@ Les changements applicatifs visibles dans Git sont datés du 2026-10-11. Les ét
 **Tool**: Lovable.
 
 **Outcome**:
+
 - En-tête « Billet ouvert - une expérimentation de lecture immersive ».
 - Suppression du surtitre orange et de la capsule Notion ; GIF original sous le titre.
 - `RelatedPanel.tsx` : Carnet, Contributeurs, Digressions, Résonances, Versions.
@@ -163,6 +167,7 @@ Les changements applicatifs visibles dans Git sont datés du 2026-10-11. Les ét
 **Intent**: ajouter et adapter les trois documents fournis dans leurs formats.
 
 **Outcome**:
+
 - README structuré en seize rubriques avec preuves, limites, prompt autonome et brouillon Notion.
 - STORY reconstitué sans inventer de ressenti ni de durée ; CHANGELOG au format Keep a Changelog.
 - Six tests réussis ; lint existant en échec (189 erreurs, 6 avertissements).
@@ -308,6 +313,7 @@ Les changements applicatifs visibles dans Git sont datés du 2026-10-11. Les ét
 **Why**: la connexion du connecteur n’était pas exploitable comme prévu dans le projet ; l’utilisateur a demandé la clé et l’accès réel aux bases.
 
 **What you learned**:
+
 - Vérifier le chemin d’accès réel avant d’annoncer une intégration.
 - Distinguer base accessible, relation renseignée et donnée affichée.
 
@@ -362,12 +368,12 @@ Aucun de ces constats n’est présenté comme une citation personnelle d’Ulri
 
 ## Artifact Links
 
-| Date | Type | Link/Location | Note |
-|---|---|---|---|
-| 2026-10-11 | Plan | `.lovable/plan/billets-ouverts-ux-prototype-2026-10-11.md` | Intention initiale ; Notion a évolué |
-| 2026-10-11 | Code | `src/components/billet/RelatedPanel.tsx`, `src/lib/notion-properties.test.ts` | Panneau et extraction testée |
-| 2026-10-12 | Preview | https://id-preview--00a5b37b-26c1-429d-abb8-0f07b490bbd4.lovable.app | Non publié ; accès externe non retesté |
-| 2026-10-12 | Documentation | [README.md](README.md), [CHANGELOG.md](CHANGELOG.md) | Mémoire actuelle et historique |
+| Date       | Type          | Link/Location                                                                 | Note                                   |
+| ---------- | ------------- | ----------------------------------------------------------------------------- | -------------------------------------- |
+| 2026-10-11 | Plan          | `.lovable/plan/billets-ouverts-ux-prototype-2026-10-11.md`                    | Intention initiale ; Notion a évolué   |
+| 2026-10-11 | Code          | `src/components/billet/RelatedPanel.tsx`, `src/lib/notion-properties.test.ts` | Panneau et extraction testée           |
+| 2026-10-12 | Preview       | https://id-preview--00a5b37b-26c1-429d-abb8-0f07b490bbd4.lovable.app          | Non publié ; accès externe non retesté |
+| 2026-10-12 | Documentation | [README.md](README.md), [CHANGELOG.md](CHANGELOG.md)                          | Mémoire actuelle et historique         |
 
 Pas de capture durable ou vidéo livrée ; les captures temporaires d’une session ne sont pas des artefacts permanents du dépôt.
 
@@ -400,25 +406,25 @@ Utiliser seulement les citations attestées. Ne pas inventer temps, coûts, émo
 
 ## Open Windows 🪟
 
-| Date | Description | Impact | Plan de fix / décision |
-|---|---|---|---|
-| 2026-10-11 | Erreur `n is not a function` non reproduite | Haut si récurrence | Reproduire avec le déclencheur exact ; fix définitif non affirmé |
-| 2026-10-12 | Conservation du dialogue annoncée mais non implémentée | Haut | Arbitrer rétention réelle ou clarification de l’interface |
-| 2026-10-12 | Résonances Notion absentes du contexte IA | Moyen | Définir quelles résonances validées doivent être transmises |
-| 2026-10-12 | Variantes/généalogie fictives ; marginalia mobiles potentiellement décalées sur Notion | Moyen | Auditer les sources et identifiants avant intégration complète |
-| 2026-10-12 | Modération locale publique, tableau d’avis fictif | Haut avant publication | Choisir la portée du service ; ne pas assimiler à une administration |
-| 2026-10-12 | Budget simulé sans contrôle serveur ni reset | Haut avant publication IA | Décision spécifique sur quotas et coûts |
-| 2026-10-13 | Rêve : trois succès/jour contrôlés uniquement sur l’appareil | Haut avant exposition publique | Définir quotas serveur et coût réel ; localStorage n’est pas une protection |
-| 2026-10-13 | Organique IA branchée ; prompt rêve corrigé sur accord | Ancien blocage de consigne levé | Valeur corrigée relue ; protections de repli conservées |
-| 2026-10-13 | Rêves temporaires, voix/erreurs/quota non vérifiés entièrement | Moyen | Arbitrer conservation puis tests dédiés ; ne pas annoncer une archive de rêves |
-| 2026-10-13 | Coolify envisagé, aucune recette de production validée | Bloque une livraison auto-hébergée prête à lancer | Choisir/valider adaptateur, médias, secrets et garde-fous ; voir README 7.7 |
-| 2026-10-12 | E-mail saisi non enregistré ; acceptation non tracée par contribution | Moyen | Clarifier l’usage ou adapter la collecte sur demande |
-| 2026-10-12 | Anciens avis positionnels | Moyen | Lot 2 : nouveaux avis Notion sur IDs stables ; aucun remappage arbitraire des anciens avis, modération toujours basée sur le secours |
-| 2026-10-12 | Commentaires Notion refusés et aucun callout lié du pilote | Bloque le test éditorial réel du lot 2 | Repli et ajouts proposés, attendent accord distinct avant écriture |
-| 2026-10-13 | Actualisation de la ligne précédente | Callout lié et deuxième séparateur désormais testés ; commentaires toujours refusés | Trois repères validés, activation volontairement reportée ; ancien blocage callout levé |
-| 2026-10-12 | Lint : 189 erreurs, 6 avertissements | Moyen | Correction dédiée ; pas de reformatage global dans cette demande |
-| 2026-10-12 | Exceptions réseau / limites IA non testées de bout en bout | Moyen | Tests dédiés avec services réels et erreurs |
-| 2026-10-12 | Fiche/relations de synchronisation Notion inconnues | Bas | Résoudre les pages cibles avant toute écriture |
+| Date       | Description                                                                            | Impact                                                                              | Plan de fix / décision                                                                                                               |
+| ---------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| 2026-10-11 | Erreur `n is not a function` non reproduite                                            | Haut si récurrence                                                                  | Reproduire avec le déclencheur exact ; fix définitif non affirmé                                                                     |
+| 2026-10-12 | Conservation du dialogue annoncée mais non implémentée                                 | Haut                                                                                | Arbitrer rétention réelle ou clarification de l’interface                                                                            |
+| 2026-10-12 | Résonances Notion absentes du contexte IA                                              | Moyen                                                                               | Définir quelles résonances validées doivent être transmises                                                                          |
+| 2026-10-12 | Variantes/généalogie fictives ; marginalia mobiles potentiellement décalées sur Notion | Moyen                                                                               | Auditer les sources et identifiants avant intégration complète                                                                       |
+| 2026-10-12 | Modération locale publique, tableau d’avis fictif                                      | Haut avant publication                                                              | Choisir la portée du service ; ne pas assimiler à une administration                                                                 |
+| 2026-10-12 | Budget simulé sans contrôle serveur ni reset                                           | Haut avant publication IA                                                           | Décision spécifique sur quotas et coûts                                                                                              |
+| 2026-10-13 | Rêve : trois succès/jour contrôlés uniquement sur l’appareil                           | Haut avant exposition publique                                                      | Définir quotas serveur et coût réel ; localStorage n’est pas une protection                                                          |
+| 2026-10-13 | Organique IA branchée ; prompt rêve corrigé sur accord                                 | Ancien blocage de consigne levé                                                     | Valeur corrigée relue ; protections de repli conservées                                                                              |
+| 2026-10-13 | Rêves temporaires, voix/erreurs/quota non vérifiés entièrement                         | Moyen                                                                               | Arbitrer conservation puis tests dédiés ; ne pas annoncer une archive de rêves                                                       |
+| 2026-10-13 | Coolify envisagé, aucune recette de production validée                                 | Bloque une livraison auto-hébergée prête à lancer                                   | Choisir/valider adaptateur, médias, secrets et garde-fous ; voir README 7.7                                                          |
+| 2026-10-12 | E-mail saisi non enregistré ; acceptation non tracée par contribution                  | Moyen                                                                               | Clarifier l’usage ou adapter la collecte sur demande                                                                                 |
+| 2026-10-12 | Anciens avis positionnels                                                              | Moyen                                                                               | Lot 2 : nouveaux avis Notion sur IDs stables ; aucun remappage arbitraire des anciens avis, modération toujours basée sur le secours |
+| 2026-10-12 | Commentaires Notion refusés et aucun callout lié du pilote                             | Bloque le test éditorial réel du lot 2                                              | Repli et ajouts proposés, attendent accord distinct avant écriture                                                                   |
+| 2026-10-13 | Actualisation de la ligne précédente                                                   | Callout lié et deuxième séparateur désormais testés ; commentaires toujours refusés | Trois repères validés, activation volontairement reportée ; ancien blocage callout levé                                              |
+| 2026-10-12 | Lint : 189 erreurs, 6 avertissements                                                   | Moyen                                                                               | Correction dédiée ; pas de reformatage global dans cette demande                                                                     |
+| 2026-10-12 | Exceptions réseau / limites IA non testées de bout en bout                             | Moyen                                                                               | Tests dédiés avec services réels et erreurs                                                                                          |
+| 2026-10-12 | Fiche/relations de synchronisation Notion inconnues                                    | Bas                                                                                 | Résoudre les pages cibles avant toute écriture                                                                                       |
 
 Ces sujets sont documentés, **pas ajoutés implicitement au périmètre de la présente demande**.
 
@@ -447,6 +453,7 @@ Ces sujets sont documentés, **pas ajoutés implicitement au périmètre de la p
 ### Session historique — 2026-10-12, adaptation documentaire
 
 **Préconditions vérifiées au départ :**
+
 - [x] Modèles fournis et ancien README lus.
 - [x] Code, architecture et historique disponibles examinés ; référence `c0c31ea`.
 - [x] Limites du projet recensées.
@@ -454,6 +461,7 @@ Ces sujets sont documentés, **pas ajoutés implicitement au périmètre de la p
 - [ ] État des branches externes vérifié — hors périmètre, aucune opération Git d’écriture.
 
 **Postconditions de fin de session :**
+
 - [x] README, STORY et CHANGELOG adaptés ; historique non réécrit.
 - [x] Open Windows et résultats de qualité documentés.
 - [x] Tests : 6 réussis, 2 fichiers.

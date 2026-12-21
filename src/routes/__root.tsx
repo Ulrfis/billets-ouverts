@@ -122,7 +122,11 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <ReaderProvider><ReaderFrame><Outlet /></ReaderFrame></ReaderProvider>
+      <ReaderProvider>
+        <ReaderFrame>
+          <Outlet />
+        </ReaderFrame>
+      </ReaderProvider>
     </QueryClientProvider>
   );
 }
